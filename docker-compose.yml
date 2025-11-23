@@ -1,0 +1,8 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: DockerFile.api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
