@@ -1,0 +1,1 @@
+# npk-2025-spam-detector-api
